@@ -35,7 +35,7 @@
 **Momentum** is an installable habit and task tracker (PWA, works offline) with features you won't find in typical habit apps: your **year in 3D** built from your real data (shareable as an image), a **Sunday review** written like a coach with one-click fixes, and a **"never twice"** comeback mode. Streaks that respect skipped days, pauses and vacations; five frequencies; reminders; weekly insights; light/dark theme; French, Spanish and English.
 
 - **Front end:** vanilla JavaScript, Three.js with hand-written shaders, no framework, no build step. · [Landing page](https://elalamiz605-tech.github.io/suivi-habitudes/) · [Open the app](https://elalamiz605-tech.github.io/suivi-habitudes/app.html) · [Code](https://github.com/elalamiz605-tech/suivi-habitudes)
-- **Back end, [Momentum Cloud](https://github.com/elalamiz605-tech/momentum-cloud):** accounts, cross-device sync with conflict detection, Web Push reminders (iOS included), server-side AI coach (Claude API) and "buddies" that share their day. Node.js, Express 5, PostgreSQL, Docker, automated tests.
+- **Back end, Momentum Cloud (private repository):** accounts, cross-device sync with conflict detection, Web Push reminders (iOS included), server-side AI coach (Claude API) and "buddies" that share their day. Node.js, Express 5, PostgreSQL, Docker, automated tests.
 
 ## 🛠️ What I can do for you
 
